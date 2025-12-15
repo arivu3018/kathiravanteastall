@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kathiravan Tea Stall</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <i class="fas fa-coffee"></i>
+            </div>
+            <h1>Kathiravan Tea Stall</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically generated -->
+            </div>
+        </div>
+    </main>
+
+    <div class="cart-container">
+        <div class="cart-icon" id="cartIcon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+        <div class="cart-sidebar" id="cartSidebar">
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total: ₹<span id="cartTotal">0</span></strong>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closePaymentModal" aria-label="Close payment modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <h3>Scan &amp; Pay</h3>
+                <p class="modal-merchant">Kathiravan Tea Stall</p>
+            </div>
+            <div class="modal-body">
+                <p class="modal-amount">Amount: ₹<span id="paymentAmount">0</span></p>
+                <div class="qr-wrapper">
+                    <img id="paymentQr" alt="UPI QR code" src="" />
+                </div>
+                <p class="modal-upi">UPI ID: <span id="upiIdText">9790180781@ptsbi</span></p>
+            </div>
+            <div class="modal-actions">
+                <button class="primary-btn" id="markPaidBtn">Payment Done</button>
+                <button class="secondary-btn" id="cancelPaymentBtn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
